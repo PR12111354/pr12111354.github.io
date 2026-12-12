@@ -27,7 +27,7 @@ Emergency vehicles (such as ambulances and fire trucks) located along busy highw
 
 ---
 
-## 🎯 Project Goals & Final Outcome
+## Final Outcome
 The finished system demonstrates a **fully automated, hands-free chain reaction** bridging digital events and physical hardware. Once the initial emergency call is triggered on the computer screen, the sensors, motors, and LEDs communicate seamlessly to:
 * Open the station bay door automatically.
 * Safely halt highway traffic in both directions.
@@ -36,6 +36,5 @@ The finished system demonstrates a **fully automated, hands-free chain reaction*
 
 ---
 
-## 🔗 Project Links
-* **Live Snap! Project:** [View on Snap!](https://berkeley.edu)
-* **Curriculum Reference:** BJC Unit 1 Lab 5R – EMS Station Activity
+## Project Link[https://berkeley.edu)](https://snap.berkeley.edu/snap/snap.html#present:Username=prince%20royall&ProjectName=EMS%20Project)
+
